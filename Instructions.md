@@ -1,14 +1,3 @@
-# Description
-[WORK IN PROGRESS]
-
-Spotify subscription feed tool. Allows you to subscribe to Spotify playlists, and creates a subscription feed playlist. Whenever any of the subscribed playlists changes, the new songs are added to the subscription feed.
-
-The program can be either run from source using Python, or independently using a set of Windows executables (no additional installations required). See the sections below for instructions.
-
-NOTE: There is no GUI yet, so all actions have to be performed using the command line. For the less technical users, detailed descriptions on how to do this have been provided in the next section. If you are familiar with Python, it is probably most convenient to just download and execute the source code directly. Instructions to do so are provided in the section [Running from source](#source_code).
-
-This tool is in a very early stage, and all contributions are very welcome. Feel free to submit a pull request if you think something can be improved.
-
 # Instructions
 ## <a name="windows_executables"></a> Using the Windows executables
 NOTE: Setting up automatic updates currently involves quite some manual labor. I hope to have the program do this automatically in the future.
@@ -18,7 +7,7 @@ NOTE: Setting up automatic updates currently involves quite some manual labor. I
 - Open the extracted SpotifySubscriber folder.
 - Hold shift and press right click on an empty space in the folder, you should see the option `"Open PowerShell window here"`:
 
-![powershell](docs/images/open_powershell.png)
+![powershell](docs/images/open_powershell.png)![tewst](docs/images/open_powershell.png)
 
 Click this option, and in the window that appears, type the following command:
 ```bash
